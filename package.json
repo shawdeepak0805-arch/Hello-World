@@ -1,0 +1,11 @@
+{
+  "name": "hello-world",
+  "version": "0.1.0",
+  "description": "A simple Hello World project.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

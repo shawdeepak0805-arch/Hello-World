@@ -1,0 +1,9 @@
+# Add Python packages here as you learn more about Python and AI
+# Example packages for AI development:
+# numpy
+# pandas
+# scikit-learn
+# matplotlib
+# torch
+# transformers
+# openai
